@@ -1,0 +1,346 @@
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Тимченко Наталья — Финансовый директор</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --bg:#0b0c10;
+    --card:#15171c;
+    --accent:#ffc400;
+    --accent-soft:#ffe27a;
+    --text:#ffffff;
+    --muted:#9aa3b2;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter', sans-serif;
+}
+
+body{
+    background:var(--bg);
+    color:var(--text);
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+    padding:80px 0;
+}
+
+/* ===== HEADER ===== */
+
+.hero{
+    text-align:center;
+}
+
+.hero h1{
+    font-size: clamp(36px,6vw,64px);
+    font-weight:800;
+    background:linear-gradient(90deg,var(--accent),#fff);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:20px;
+    color:var(--muted);
+}
+
+/* ===== TITLES ===== */
+
+.section-title{
+    font-size:30px;
+    margin-bottom:40px;
+    position:relative;
+}
+
+.section-title::after{
+    content:'';
+    width:70px;
+    height:4px;
+    background:var(--accent);
+    position:absolute;
+    bottom:-10px;
+    left:0;
+}
+
+/* ===== ABOUT ===== */
+
+.about{
+    background:linear-gradient(145deg,rgba(255,196,0,0.15),rgba(255,255,255,0.04));
+    padding:40px;
+    border-radius:18px;
+}
+
+/* ===== SKILLS ===== */
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.skill-card{
+    background:var(--card);
+    padding:30px;
+    border-radius:16px;
+    transition:.3s;
+    border:1px solid transparent;
+}
+
+.skill-card:hover{
+    transform:translateY(-8px);
+    border-color:var(--accent);
+    box-shadow:0 15px 35px rgba(255,196,0,0.2);
+}
+
+.skill-card h3{
+    color:var(--accent-soft);
+    margin-bottom:10px;
+}
+
+/* ===== CASES ===== */
+
+.case{
+    background:var(--card);
+    padding:30px;
+    border-left:5px solid var(--accent);
+    border-radius:14px;
+    margin-bottom:20px;
+}
+
+/* ===== TOOLS ===== */
+
+.tools{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.tag{
+    padding:8px 16px;
+    border-radius:40px;
+    background:var(--card);
+    border:1px solid var(--accent);
+    font-size:14px;
+    transition:.3s;
+}
+
+.tag:hover{
+    background:var(--accent);
+    color:#000;
+}
+
+/* ===== REVIEWS ===== */
+
+.review{
+    background:var(--card);
+    padding:25px;
+    border-radius:14px;
+    margin-bottom:15px;
+    position:relative;
+}
+
+.review::before{
+    content:"“";
+    font-size:42px;
+    color:var(--accent);
+    position:absolute;
+    top:-10px;
+    left:15px;
+}
+
+/* ===== FORM ===== */
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    max-width:500px;
+}
+
+input, textarea{
+    padding:14px;
+    border-radius:10px;
+    border:none;
+    background:#1c1f26;
+    color:#fff;
+}
+
+button{
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:var(--accent);
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+/* ===== SCROLL ANIMATION ===== */
+
+.hidden{
+    opacity:0;
+    transform:translateY(40px);
+    transition:all .7s ease;
+}
+
+.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* ===== MOBILE ===== */
+
+@media(max-width:768px){
+    .container{
+        padding:50px 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="container hero hidden">
+    <h1>Тимченко Наталья Николаевна</h1>
+    <p>Независимый финансовый директор</p>
+</div>
+
+<!-- ABOUT -->
+<div class="container hidden">
+    <div class="section-title">Обо мне</div>
+    <div class="about">
+        Помогаю предпринимателям видеть реальную финансовую картину бизнеса,
+        находить точки роста прибыли и наводить порядок в цифрах.
+        Соединяю системный анализ и бережный подход к управлению финансами.
+    </div>
+</div>
+
+<!-- SKILLS -->
+<div class="container hidden">
+    <div class="section-title">Навыки</div>
+    <div class="skills">
+        <div class="skill-card">
+            <h3>Google Sheets</h3>
+            Работаю с таблицами как с полноценной системой управления финансами.
+        </div>
+        <div class="skill-card">
+            <h3>Финансовая аналитика</h3>
+            Показываю где теряется прибыль и как её вернуть.
+        </div>
+        <div class="skill-card">
+            <h3>Рост бизнеса</h3>
+            Выстраиваю систему управления финансами.
+        </div>
+    </div>
+</div>
+
+<!-- CASES -->
+<div class="container hidden">
+    <div class="section-title">Кейсы</div>
+
+    <div class="case">
+        Рост прибыли компании на 27% после внедрения финансовой модели.
+    </div>
+
+    <div class="case">
+        Сокращение расходов бизнеса на 18% через аудит затрат.
+    </div>
+</div>
+
+<!-- TOOLS -->
+<div class="container hidden">
+    <div class="section-title">Инструменты</div>
+    <div class="tools">
+        <div class="tag">Google Sheets</div>
+        <div class="tag">Unit-экономика</div>
+        <div class="tag">Бюджетирование</div>
+        <div class="tag">BI-отчёты</div>
+        <div class="tag">Финмодели</div>
+        <div class="tag">Платежный календарь</div>
+    </div>
+</div>
+
+<!-- REVIEWS -->
+<div class="container hidden">
+    <div class="section-title">Отзывы</div>
+    <div class="review">Это просто офигеть</div>
+    <div class="review">Лучший финдир в мире</div>
+    <div class="review">Радостно и полезно</div>
+</div>
+
+<!-- FORM -->
+<div class="container hidden">
+    <div class="section-title">Связаться со мной</div>
+
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Ваше имя" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <textarea id="message" placeholder="Сообщение" rows="4" required></textarea>
+        <button type="submit">Отправить</button>
+    </form>
+
+</div>
+
+<script>
+
+/* Scroll animation */
+const observer = new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+        if(entry.isIntersecting){
+            entry.target.classList.add('show');
+        }
+    });
+});
+
+document.querySelectorAll('.hidden').forEach(el=>{
+    observer.observe(el);
+});
+
+/* Form validation */
+document.getElementById('contactForm').addEventListener('submit', function(e){
+
+    e.preventDefault();
+
+    let name = document.getElementById('name').value.trim();
+    let email = document.getElementById('email').value.trim();
+    let message = document.getElementById('message').value.trim();
+
+    if(name.length < 2){
+        alert('Введите имя');
+        return;
+    }
+
+    if(!email.includes('@')){
+        alert('Введите корректный email');
+        return;
+    }
+
+    if(message.length < 5){
+        alert('Сообщение слишком короткое');
+        return;
+    }
+
+    alert('Сообщение отправлено!');
+    this.reset();
+});
+
+</script>
+
+</body>
+</html>
